@@ -1,0 +1,8 @@
+Method 1: (4*5)/2
+No. Iterations: 1
+
+Method 2: 1+2+3+4
+No. Iterations: 4
+
+Method 3: 1+(1+1)+(1+1+1)+(1+1+1+1)
+No. Iterations: 10
